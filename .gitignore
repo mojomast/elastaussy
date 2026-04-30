@@ -1,0 +1,8 @@
+/elasta
+/test_runner
+*.o
+*.a
+*.so
+.DS_Store
+.built
+.failed
